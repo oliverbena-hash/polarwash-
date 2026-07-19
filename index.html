@@ -5,575 +5,724 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Polar Wash | Exterior Cleaning in Sault Ste. Marie, ON</title>
   <meta name="description" content="Polar Wash offers professional window, siding, driveway and gutter cleaning in Sault Ste. Marie, Ontario. Make your property look new again — fast, affordable, reliable. Call 705-975-2223 for a free quote.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❄️</text></svg>">
+  <link rel="icon" type="image/png" href="assets/mascot.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
   <style>
     :root {
+      --blue: #2196d4;
+      --blue-dark: #0e6fb0;
+      --blue-deep: #0a5588;
+      --navy: #0b2e4a;
+      --navy-deep: #06192b;
       --ice-50: #f2f9fd;
       --ice-100: #e3f2fb;
       --ice-200: #bde2f5;
-      --blue-500: #1c8fd6;
-      --blue-600: #0e6fb0;
-      --blue-700: #0a5588;
-      --navy-800: #0b2e4a;
-      --navy-900: #071f33;
-      --white: #ffffff;
-      --slate-600: #46617a;
-      --amber: #f5a623;
-      --radius: 14px;
+      --slate: #46617a;
+      --white: #fff;
+      --amber: #fbbc04;
+      --radius: 16px;
       --shadow: 0 10px 30px rgba(11, 46, 74, 0.10);
-      --shadow-lg: 0 20px 50px rgba(11, 46, 74, 0.18);
+      --shadow-lg: 0 24px 60px rgba(11, 46, 74, 0.22);
+      --font-head: "Fjalla One", "Arial Narrow", sans-serif;
+      --font-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
     }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
-      color: var(--navy-800);
+      font-family: var(--font-body);
+      color: var(--navy);
       background: var(--white);
-      line-height: 1.6;
+      line-height: 1.65;
+      overflow-x: hidden;
     }
-    img { max-width: 100%; display: block; }
-    a { color: var(--blue-600); }
-    .container { width: min(1120px, 92%); margin: 0 auto; }
-    section { padding: 80px 0; }
-    h1, h2, h3 { line-height: 1.2; }
+    img, video { max-width: 100%; display: block; }
+    .container { width: min(1160px, 92%); margin: 0 auto; }
+    section { padding: 96px 0; position: relative; }
+    h1, h2, h3 { font-family: var(--font-head); font-weight: 400; line-height: 1.15; letter-spacing: 0.01em; }
     .section-label {
       display: inline-block;
-      font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: var(--blue-600);
+      color: var(--blue-dark);
       background: var(--ice-100);
-      padding: 6px 14px;
+      padding: 7px 16px;
       border-radius: 999px;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
-    .section-title { font-size: clamp(1.7rem, 3.5vw, 2.4rem); margin-bottom: 12px; }
-    .section-sub { color: var(--slate-600); max-width: 640px; }
+    .section-title { font-size: clamp(1.9rem, 4vw, 2.9rem); margin-bottom: 14px; text-transform: uppercase; }
+    .section-sub { color: var(--slate); max-width: 660px; font-size: 1.06rem; }
+
+    /* ---------- Reveal animations ---------- */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+    .reveal-d1 { transition-delay: 0.1s; }
+    .reveal-d2 { transition-delay: 0.2s; }
+    .reveal-d3 { transition-delay: 0.3s; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      * { animation: none !important; }
+    }
 
     /* ---------- Buttons ---------- */
     .btn {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      font-weight: 700;
+      gap: 10px;
+      font-family: var(--font-body);
+      font-weight: 800;
       font-size: 1rem;
-      padding: 14px 28px;
+      padding: 15px 30px;
       border-radius: 999px;
       border: 2px solid transparent;
       cursor: pointer;
       text-decoration: none;
-      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+      white-space: nowrap;
     }
-    .btn:hover { transform: translateY(-2px); }
+    .btn:hover { transform: translateY(-3px); }
+    .btn:active { transform: translateY(-1px); }
     .btn-primary {
-      background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+      background: linear-gradient(135deg, var(--blue), var(--blue-deep));
       color: var(--white);
-      box-shadow: 0 8px 20px rgba(14, 111, 176, 0.35);
+      box-shadow: 0 10px 24px rgba(14, 111, 176, 0.4);
     }
-    .btn-primary:hover { box-shadow: 0 12px 26px rgba(14, 111, 176, 0.45); }
-    .btn-outline {
-      background: transparent;
-      color: var(--white);
-      border-color: rgba(255, 255, 255, 0.7);
-    }
-    .btn-outline:hover { background: rgba(255, 255, 255, 0.12); }
+    .btn-primary:hover { box-shadow: 0 16px 32px rgba(14, 111, 176, 0.5); }
+    .btn-outline { background: transparent; color: var(--white); border-color: rgba(255,255,255,0.65); }
+    .btn-outline:hover { background: rgba(255,255,255,0.12); }
+    .btn-ghost { background: var(--ice-100); color: var(--blue-deep); }
+    .btn-ghost:hover { background: var(--ice-200); }
 
     /* ---------- Header ---------- */
     header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--ice-100);
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      transition: background 0.3s ease, box-shadow 0.3s ease, padding 0.3s ease;
+      background: transparent;
     }
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 14px 0;
+    header.scrolled {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 24px rgba(11, 46, 74, 0.12);
     }
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: var(--navy-800);
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; transition: padding 0.3s ease; }
+    header.scrolled .nav { padding: 8px 0; }
+    .logo-link { display: flex; align-items: center; text-decoration: none; }
+    .logo-img { height: 58px; width: auto; transition: height 0.3s ease; filter: drop-shadow(0 2px 6px rgba(255,255,255,0.9)) drop-shadow(0 0 2px rgba(255,255,255,0.9)); }
+    header.scrolled .logo-img { height: 46px; filter: none; }
+    .nav-links { display: flex; align-items: center; gap: 30px; list-style: none; }
+    .nav-links a:not(.btn) {
       text-decoration: none;
-      letter-spacing: -0.02em;
-    }
-    .logo .flake {
-      display: grid;
-      place-items: center;
-      width: 40px;
-      height: 40px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
       color: var(--white);
-      font-size: 1.3rem;
+      font-weight: 700;
+      font-size: 0.97rem;
+      text-shadow: 0 1px 8px rgba(6, 25, 43, 0.6);
+      transition: color 0.2s ease;
     }
-    .logo span.wash { color: var(--blue-600); }
-    .nav-links { display: flex; align-items: center; gap: 28px; list-style: none; }
-    .nav-links a {
-      text-decoration: none;
-      color: var(--navy-800);
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-    .nav-links a:hover { color: var(--blue-600); }
-    .nav-cta { padding: 10px 20px; font-size: 0.9rem; }
+    header.scrolled .nav-links a:not(.btn) { color: var(--navy); text-shadow: none; }
+    .nav-links a:not(.btn):hover { color: var(--blue); }
+    .nav-cta { padding: 11px 22px; font-size: 0.92rem; }
     .nav-toggle {
       display: none;
-      background: none;
-      border: none;
-      font-size: 1.6rem;
-      color: var(--navy-800);
+      background: none; border: none;
+      font-size: 1.8rem;
+      color: var(--white);
       cursor: pointer;
+      line-height: 1;
+      text-shadow: 0 1px 8px rgba(6,25,43,0.6);
     }
+    header.scrolled .nav-toggle { color: var(--navy); text-shadow: none; }
 
     /* ---------- Hero ---------- */
     .hero {
       position: relative;
-      padding: 110px 0 130px;
-      background:
-        radial-gradient(1200px 500px at 80% -10%, rgba(28, 143, 214, 0.35), transparent 60%),
-        radial-gradient(900px 420px at 10% 110%, rgba(28, 143, 214, 0.25), transparent 60%),
-        linear-gradient(160deg, var(--navy-900) 0%, var(--navy-800) 45%, var(--blue-700) 100%);
-      color: var(--white);
-      overflow: hidden;
-    }
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background-image: radial-gradient(rgba(255,255,255,0.12) 1.5px, transparent 1.5px);
-      background-size: 34px 34px;
-      opacity: 0.35;
-      pointer-events: none;
-    }
-    .hero-inner { position: relative; z-index: 1; max-width: 720px; }
-    .hero-badge {
-      display: inline-flex;
+      min-height: 100svh;
+      display: flex;
       align-items: center;
-      gap: 8px;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      padding: 8px 16px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 22px;
+      padding: 140px 0 120px;
+      color: var(--white);
+      background: var(--navy-deep);
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background: url("assets/patio-wash.jpg") center 35% / cover no-repeat;
+      z-index: -2;
+      transform: scale(1.06);
+      animation: heroZoom 18s ease-in-out infinite alternate;
+    }
+    @keyframes heroZoom { from { transform: scale(1.06); } to { transform: scale(1.14); } }
+    .hero::before {
+      content: "";
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(100deg, rgba(6, 25, 43, 0.94) 0%, rgba(8, 46, 74, 0.82) 45%, rgba(10, 85, 136, 0.45) 100%);
+      z-index: -1;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 40px; align-items: center; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.28);
+      padding: 8px 18px; border-radius: 999px;
+      font-size: 0.86rem; font-weight: 700;
+      margin-bottom: 24px;
+      backdrop-filter: blur(4px);
     }
     .hero h1 {
-      font-size: clamp(2.2rem, 5.5vw, 3.6rem);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 18px;
+      font-size: clamp(2.6rem, 6.5vw, 4.6rem);
+      text-transform: uppercase;
+      margin-bottom: 20px;
     }
-    .hero h1 em { font-style: normal; color: var(--ice-200); }
-    .hero p.lead {
-      font-size: clamp(1.05rem, 2vw, 1.25rem);
-      color: rgba(255, 255, 255, 0.85);
-      margin-bottom: 32px;
-      max-width: 560px;
+    .hero h1 .accent {
+      color: transparent;
+      background: linear-gradient(120deg, #7cc9f0, #bde2f5 60%, #ffffff);
+      -webkit-background-clip: text;
+      background-clip: text;
     }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
-    .hero-stats {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 36px;
-      margin-top: 48px;
+    .hero p.lead { font-size: clamp(1.08rem, 2vw, 1.3rem); color: rgba(255,255,255,0.88); margin-bottom: 34px; max-width: 580px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 52px; }
+    .hero-stats { display: flex; flex-wrap: wrap; gap: 40px; }
+    .hero-stats .stat strong { display: block; font-family: var(--font-head); font-size: 1.7rem; letter-spacing: 0.02em; }
+    .hero-stats .stat span { font-size: 0.86rem; color: rgba(255,255,255,0.72); }
+    .hero-mascot { position: relative; text-align: center; }
+    .hero-mascot img {
+      width: min(330px, 80%);
+      margin: 0 auto;
+      filter: drop-shadow(0 24px 40px rgba(0,0,0,0.45));
+      animation: bearFloat 5s ease-in-out infinite;
     }
-    .hero-stats .stat strong { display: block; font-size: 1.5rem; }
-    .hero-stats .stat span { font-size: 0.85rem; color: rgba(255, 255, 255, 0.7); }
+    @keyframes bearFloat { 0%,100% { transform: translateY(0) rotate(-1.5deg); } 50% { transform: translateY(-16px) rotate(1.5deg); } }
+    .hero-mascot .puddle {
+      width: 62%; height: 26px;
+      margin: -6px auto 0;
+      background: radial-gradient(ellipse at center, rgba(125, 201, 240, 0.5), transparent 70%);
+      border-radius: 50%;
+      animation: puddle 5s ease-in-out infinite;
+    }
+    @keyframes puddle { 0%,100% { transform: scaleX(1); opacity: 0.9; } 50% { transform: scaleX(0.78); opacity: 0.55; } }
+    .scroll-hint {
+      position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%);
+      color: rgba(255,255,255,0.65);
+      font-size: 1.6rem;
+      animation: hintBob 2s ease-in-out infinite;
+      text-decoration: none;
+    }
+    @keyframes hintBob { 0%,100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, 10px); } }
+
+    /* snow */
+    .snow { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+    .flake {
+      position: absolute;
+      top: -4vh;
+      color: rgba(255,255,255,0.5);
+      user-select: none;
+      animation: fall linear infinite;
+    }
+    @keyframes fall {
+      to { transform: translateY(110vh) rotate(320deg); }
+    }
+
+    /* ---------- Trust bar ---------- */
+    .trustbar { background: var(--navy); color: var(--white); padding: 22px 0; }
+    .trustbar .container { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 54px; align-items: center; }
+    .trust-item { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 0.98rem; }
+    .trust-item .tick { color: #7cc9f0; font-size: 1.1rem; }
 
     /* ---------- Services ---------- */
     .services { background: var(--ice-50); }
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 22px;
-      margin-top: 40px;
-    }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 24px; margin-top: 48px; }
     .service-card {
       background: var(--white);
       border-radius: var(--radius);
-      padding: 28px 24px;
+      overflow: hidden;
       box-shadow: var(--shadow);
       border: 1px solid var(--ice-100);
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex; flex-direction: column;
     }
-    .service-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
-    .service-icon {
-      width: 52px;
-      height: 52px;
-      display: grid;
-      place-items: center;
-      border-radius: 14px;
-      background: var(--ice-100);
-      font-size: 1.6rem;
-      margin-bottom: 16px;
-    }
-    .service-card h3 { font-size: 1.15rem; margin-bottom: 8px; }
-    .service-card p { color: var(--slate-600); font-size: 0.95rem; }
+    .service-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+    .service-card .thumb { aspect-ratio: 4 / 3; overflow: hidden; }
+    .service-card .thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+    .service-card:hover .thumb img { transform: scale(1.07); }
+    .service-card .body { padding: 22px 20px 26px; flex: 1; }
+    .service-card h3 { font-size: 1.22rem; margin-bottom: 8px; text-transform: uppercase; }
+    .service-card p { color: var(--slate); font-size: 0.95rem; }
 
-    /* ---------- Why choose ---------- */
-    .why-grid {
-      display: grid;
-      grid-template-columns: 1.05fr 1fr;
-      gap: 56px;
-      align-items: center;
-    }
-    .why-visual {
-      position: relative;
-      border-radius: 20px;
+    /* ---------- Video ---------- */
+    .video-section { background: linear-gradient(160deg, var(--navy-deep), var(--navy) 55%, var(--blue-deep)); color: var(--white); overflow: hidden; }
+    .video-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 60px; align-items: center; }
+    .phone {
+      width: min(330px, 88%);
+      margin: 0 auto;
+      border-radius: 38px;
+      border: 10px solid #0d1b29;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.5), inset 0 0 0 2px rgba(255,255,255,0.08);
       overflow: hidden;
-      box-shadow: var(--shadow-lg);
-      aspect-ratio: 4 / 3.1;
-      background: linear-gradient(150deg, var(--ice-100), var(--ice-200));
+      position: relative;
+      background: #000;
+      transform: rotate(-2deg);
     }
-    .why-visual .half { position: absolute; inset: 0; }
-    .why-visual .half.before {
-      background: linear-gradient(150deg, #8a9aa8, #5d6f7e);
-      clip-path: polygon(0 0, 55% 0, 45% 100%, 0 100%);
-    }
-    .why-visual .half.after {
-      background: linear-gradient(150deg, #d7ecf9, #9fd0ef);
-      clip-path: polygon(55% 0, 100% 0, 100% 100%, 45% 100%);
-    }
-    .why-visual .tag {
-      position: absolute;
-      top: 18px;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding: 6px 14px;
-      border-radius: 999px;
-    }
-    .why-visual .tag.t-before { left: 18px; background: rgba(7, 31, 51, 0.75); color: var(--white); }
-    .why-visual .tag.t-after { right: 18px; background: var(--white); color: var(--blue-700); }
-    .why-visual .divider {
-      position: absolute;
-      top: -5%;
-      bottom: -5%;
-      left: 50%;
-      width: 4px;
-      background: var(--white);
-      transform: rotate(6deg);
-      box-shadow: 0 0 14px rgba(7, 31, 51, 0.25);
-    }
-    .why-visual .house {
-      position: absolute;
-      inset: 0;
-      display: grid;
-      place-items: center;
-      font-size: clamp(4rem, 9vw, 6.5rem);
-      opacity: 0.9;
-    }
-    .why-list { list-style: none; margin-top: 26px; display: grid; gap: 18px; }
-    .why-list li { display: flex; gap: 14px; align-items: flex-start; }
-    .check {
+    .phone video { width: 100%; height: auto; }
+    .video-copy .section-label { background: rgba(255,255,255,0.12); color: #9fd4f2; }
+    .video-copy .section-sub { color: rgba(255,255,255,0.82); }
+    .video-points { list-style: none; margin-top: 30px; display: grid; gap: 16px; }
+    .video-points li { display: flex; gap: 14px; align-items: flex-start; font-size: 1.02rem; }
+    .video-points .tick {
       flex-shrink: 0;
-      width: 30px;
-      height: 30px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      background: var(--ice-100);
-      color: var(--blue-600);
-      font-weight: 800;
-      font-size: 0.9rem;
+      width: 30px; height: 30px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: rgba(125, 201, 240, 0.18);
+      color: #7cc9f0; font-weight: 800; font-size: 0.9rem;
       margin-top: 2px;
     }
-    .why-list strong { display: block; }
-    .why-list p { color: var(--slate-600); font-size: 0.95rem; }
 
-    /* ---------- Testimonials ---------- */
-    .testimonials { background: var(--ice-50); }
-    .testimonial-grid {
+    /* ---------- Gallery ---------- */
+    .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 22px;
-      margin-top: 40px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 48px;
     }
-    .testimonial {
-      background: var(--white);
+    .g-item {
+      position: relative;
       border-radius: var(--radius);
-      padding: 28px;
+      overflow: hidden;
+      cursor: zoom-in;
       box-shadow: var(--shadow);
-      border: 1px solid var(--ice-100);
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
+      aspect-ratio: 4 / 3;
+      border: none; padding: 0; background: none;
     }
-    .stars { color: var(--amber); letter-spacing: 2px; }
-    .testimonial blockquote { color: var(--slate-600); font-size: 0.98rem; }
-    .testimonial footer { font-weight: 700; font-size: 0.9rem; }
-    .testimonial footer span { display: block; font-weight: 500; color: var(--slate-600); font-size: 0.8rem; }
+    .g-item.tall { grid-row: span 2; aspect-ratio: auto; }
+    .g-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s ease; }
+    .g-item:hover img { transform: scale(1.06); }
+    .g-item .cap {
+      position: absolute; left: 0; right: 0; bottom: 0;
+      padding: 34px 16px 14px;
+      background: linear-gradient(transparent, rgba(6, 25, 43, 0.82));
+      color: var(--white);
+      font-weight: 700; font-size: 0.92rem;
+      text-align: left;
+    }
+    .lightbox {
+      position: fixed; inset: 0; z-index: 200;
+      background: rgba(6, 25, 43, 0.93);
+      display: none;
+      align-items: center; justify-content: center;
+      padding: 4vh 4vw;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 100%; max-height: 88vh; border-radius: 12px; box-shadow: 0 30px 90px rgba(0,0,0,0.6); }
+    .lightbox .lb-cap { position: absolute; bottom: 3.5vh; left: 0; right: 0; text-align: center; color: var(--white); font-weight: 700; }
+    .lightbox .lb-close {
+      position: absolute; top: 20px; right: 26px;
+      background: none; border: none; color: var(--white);
+      font-size: 2.4rem; cursor: pointer; line-height: 1;
+    }
+
+    /* ---------- Why / mascot ---------- */
+    .why { background: var(--ice-50); }
+    .why-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 60px; align-items: center; }
+    .why-mascot { text-align: center; position: relative; }
+    .why-mascot img { width: min(300px, 75%); margin: 0 auto; animation: bearFloat 6s ease-in-out infinite; filter: drop-shadow(0 18px 30px rgba(11,46,74,0.25)); }
+    .why-mascot .bubble {
+      display: inline-block;
+      background: var(--white);
+      border: 2px solid var(--ice-200);
+      border-radius: 18px 18px 18px 4px;
+      box-shadow: var(--shadow);
+      padding: 12px 20px;
+      font-weight: 800;
+      color: var(--blue-deep);
+      margin-bottom: 18px;
+      position: relative;
+    }
+    .why-list { list-style: none; margin-top: 30px; display: grid; gap: 20px; }
+    .why-list li { display: flex; gap: 16px; align-items: flex-start; }
+    .check {
+      flex-shrink: 0;
+      width: 34px; height: 34px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: var(--ice-100); color: var(--blue-dark);
+      font-weight: 800; font-size: 1rem;
+      margin-top: 2px;
+    }
+    .why-list strong { display: block; font-size: 1.05rem; }
+    .why-list p { color: var(--slate); font-size: 0.96rem; }
+
+    /* ---------- Google reviews ---------- */
+    .reviews-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; }
+    .g-score { display: flex; align-items: center; gap: 16px; }
+    .g-logo {
+      width: 56px; height: 56px; border-radius: 14px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+      display: grid; place-items: center;
+      font-size: 1.9rem; font-weight: 800;
+      font-family: Arial, sans-serif;
+    }
+    .g-logo span { background: linear-gradient(to right, #4285F4 0 25%, #EA4335 25% 50%, #FBBC04 50% 75%, #34A853 75% 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .g-score .num { font-family: var(--font-head); font-size: 2.4rem; line-height: 1; }
+    .stars { color: var(--amber); letter-spacing: 3px; font-size: 1.05rem; }
+    .g-score small { color: var(--slate); font-weight: 600; }
+    .review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-top: 44px; }
+    .review-card {
+      background: var(--white);
+      border: 1px solid var(--ice-100);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 26px;
+      display: flex; flex-direction: column; gap: 14px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .review-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    .review-top { display: flex; align-items: center; gap: 13px; }
+    .avatar {
+      width: 44px; height: 44px; border-radius: 50%;
+      display: grid; place-items: center;
+      color: var(--white); font-weight: 800; font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+    .review-top .who strong { display: block; font-size: 0.98rem; }
+    .review-top .who span { font-size: 0.8rem; color: var(--slate); }
+    .review-card blockquote { color: var(--slate); font-size: 0.97rem; flex: 1; }
+    .review-gmark { display: flex; align-items: center; gap: 8px; font-size: 0.8rem; color: var(--slate); font-weight: 600; }
+    .review-gmark .mini-g { font-family: Arial, sans-serif; font-weight: 800; font-size: 1rem; background: linear-gradient(to right, #4285F4 0 25%, #EA4335 25% 50%, #FBBC04 50% 75%, #34A853 75% 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .reviews-cta { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
 
     /* ---------- Quote ---------- */
-    .quote-wrap {
-      display: grid;
-      grid-template-columns: 1fr 1.1fr;
-      gap: 56px;
-      align-items: start;
-    }
-    .quote-info h2 { margin-bottom: 12px; }
-    .quote-info p { color: var(--slate-600); margin-bottom: 26px; }
-    .contact-list { list-style: none; display: grid; gap: 18px; }
-    .contact-list li { display: flex; gap: 14px; align-items: flex-start; }
+    .quote { background: var(--ice-50); }
+    .quote-wrap { display: grid; grid-template-columns: 1fr 1.1fr; gap: 60px; align-items: start; }
+    .quote-info p { color: var(--slate); margin-bottom: 28px; font-size: 1.04rem; }
+    .contact-list { list-style: none; display: grid; gap: 20px; }
+    .contact-list li { display: flex; gap: 16px; align-items: center; }
     .contact-list .ico {
       flex-shrink: 0;
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      background: var(--ice-100);
-      font-size: 1.2rem;
+      width: 50px; height: 50px; border-radius: 14px;
+      display: grid; place-items: center;
+      background: var(--white); box-shadow: var(--shadow);
+      font-size: 1.3rem;
     }
-    .contact-list strong { display: block; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--slate-600); }
-    .contact-list a { text-decoration: none; font-weight: 600; color: var(--navy-800); }
-    .contact-list a:hover { color: var(--blue-600); }
+    .contact-list strong { display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--slate); }
+    .contact-list a { text-decoration: none; font-weight: 800; color: var(--navy); font-size: 1.06rem; }
+    .contact-list a:hover { color: var(--blue-dark); }
+    .quote-mascot { margin-top: 36px; display: flex; align-items: center; gap: 14px; }
+    .quote-mascot img { width: 86px; flex-shrink: 0; }
+    .quote-mascot .tip {
+      background: var(--white);
+      border: 2px solid var(--ice-200);
+      border-radius: 4px 18px 18px 18px;
+      padding: 12px 18px;
+      font-weight: 700; color: var(--blue-deep); font-size: 0.95rem;
+      box-shadow: var(--shadow);
+    }
     form.quote-form {
       background: var(--white);
       border: 1px solid var(--ice-100);
-      border-radius: 18px;
+      border-radius: 20px;
       box-shadow: var(--shadow-lg);
-      padding: 34px;
-      display: grid;
-      gap: 16px;
+      padding: 38px;
+      display: grid; gap: 18px;
     }
-    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    label { font-weight: 600; font-size: 0.88rem; display: grid; gap: 6px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    label { font-weight: 700; font-size: 0.89rem; display: grid; gap: 7px; }
     input, select, textarea {
       font: inherit;
-      padding: 12px 14px;
-      border-radius: 10px;
+      padding: 13px 15px;
+      border-radius: 12px;
       border: 1.5px solid var(--ice-200);
       background: var(--ice-50);
-      color: var(--navy-800);
+      color: var(--navy);
       width: 100%;
     }
     input:focus, select:focus, textarea:focus {
       outline: none;
-      border-color: var(--blue-500);
+      border-color: var(--blue);
       background: var(--white);
-      box-shadow: 0 0 0 3px rgba(28, 143, 214, 0.15);
+      box-shadow: 0 0 0 4px rgba(33, 150, 212, 0.14);
     }
-    textarea { resize: vertical; min-height: 96px; }
-    .form-note { font-size: 0.8rem; color: var(--slate-600); }
+    textarea { resize: vertical; min-height: 100px; }
+    .form-note { font-size: 0.8rem; color: var(--slate); }
     .form-success {
       display: none;
       background: var(--ice-100);
-      border: 1.5px solid var(--blue-500);
-      border-radius: 12px;
-      padding: 18px;
-      font-size: 0.95rem;
+      border: 2px solid var(--blue);
+      border-radius: 14px;
+      padding: 20px;
+      font-size: 0.97rem;
     }
     .form-success.show { display: block; }
-    .form-success a { font-weight: 700; }
+    .form-success a { font-weight: 800; color: var(--blue-deep); }
 
     /* ---------- CTA band ---------- */
     .cta-band {
-      background: linear-gradient(135deg, var(--blue-700), var(--navy-800));
+      background: linear-gradient(120deg, var(--blue-deep), var(--navy) 70%);
       color: var(--white);
-      text-align: center;
-      padding: 64px 0;
+      padding: 84px 0;
+      overflow: hidden;
+      position: relative;
     }
-    .cta-band h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 10px; }
-    .cta-band p { color: rgba(255, 255, 255, 0.8); margin-bottom: 26px; }
+    .cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 40px; position: relative; z-index: 1; }
+    .cta-inner h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); text-transform: uppercase; margin-bottom: 10px; }
+    .cta-inner p { color: rgba(255,255,255,0.82); margin-bottom: 26px; font-size: 1.08rem; }
+    .cta-bear { flex-shrink: 0; width: 190px; transform: rotate(3deg); filter: drop-shadow(0 16px 30px rgba(0,0,0,0.4)); animation: bearFloat 5.5s ease-in-out infinite; }
 
     /* ---------- Footer ---------- */
-    footer.site-footer {
-      background: var(--navy-900);
-      color: rgba(255, 255, 255, 0.75);
-      padding: 56px 0 28px;
-      font-size: 0.92rem;
-    }
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 40px;
-      margin-bottom: 40px;
-    }
-    .footer-grid h4 { color: var(--white); margin-bottom: 14px; font-size: 1rem; }
-    .footer-grid ul { list-style: none; display: grid; gap: 10px; }
-    .footer-grid a { color: rgba(255, 255, 255, 0.75); text-decoration: none; }
+    footer.site-footer { background: var(--navy-deep); color: rgba(255,255,255,0.72); padding: 64px 0 30px; font-size: 0.94rem; }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 44px; margin-bottom: 44px; }
+    .footer-logo-img { height: 64px; width: auto; margin-bottom: 16px; filter: drop-shadow(0 0 1px rgba(255,255,255,0.95)) drop-shadow(0 0 10px rgba(255,255,255,0.35)); }
+    .footer-grid h4 { color: var(--white); margin-bottom: 16px; font-size: 1rem; font-family: var(--font-head); text-transform: uppercase; letter-spacing: 0.06em; }
+    .footer-grid ul { list-style: none; display: grid; gap: 11px; }
+    .footer-grid a { color: rgba(255,255,255,0.72); text-decoration: none; transition: color 0.15s ease; }
     .footer-grid a:hover { color: var(--white); }
-    .footer-logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.2rem; color: var(--white); margin-bottom: 12px; }
-    .footer-logo .flake {
-      width: 34px; height: 34px; border-radius: 10px;
-      display: grid; place-items: center;
-      background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
-    }
-    .social-row { display: flex; gap: 12px; margin-top: 16px; }
+    .social-row { display: flex; gap: 12px; margin-top: 18px; }
     .social-row a {
-      width: 40px; height: 40px; border-radius: 10px;
+      width: 42px; height: 42px; border-radius: 12px;
       display: grid; place-items: center;
-      background: rgba(255, 255, 255, 0.08);
-      transition: background 0.15s ease;
+      background: rgba(255,255,255,0.08);
+      transition: background 0.15s ease, transform 0.15s ease;
     }
-    .social-row a:hover { background: rgba(255, 255, 255, 0.18); }
-    .social-row svg { width: 20px; height: 20px; fill: currentColor; color: var(--white); }
+    .social-row a:hover { background: var(--blue-dark); transform: translateY(-3px); }
+    .social-row svg { width: 20px; height: 20px; fill: #fff; }
     .footer-bottom {
-      border-top: 1px solid rgba(255, 255, 255, 0.12);
-      padding-top: 22px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 0.82rem;
-      color: rgba(255, 255, 255, 0.55);
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 24px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+      font-size: 0.83rem; color: rgba(255,255,255,0.5);
     }
 
     /* ---------- Responsive ---------- */
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-mascot { display: none; }
+      .video-grid, .why-grid, .quote-wrap { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .g-item.tall { grid-row: auto; aspect-ratio: 4/3; }
+      .cta-inner { flex-direction: column; text-align: center; }
+      .footer-grid { grid-template-columns: 1fr; gap: 34px; }
+    }
     @media (max-width: 860px) {
-      section { padding: 60px 0; }
+      section { padding: 68px 0; }
       .nav-links {
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
+        position: fixed;
+        top: 0; right: 0; bottom: 0;
+        width: min(320px, 82vw);
         flex-direction: column;
         align-items: flex-start;
-        gap: 0;
-        background: var(--white);
-        border-bottom: 1px solid var(--ice-100);
-        box-shadow: var(--shadow);
-        display: none;
-        padding: 10px 4%;
+        justify-content: flex-start;
+        gap: 6px;
+        background: var(--navy-deep);
+        padding: 90px 30px 30px;
+        transform: translateX(100%);
+        transition: transform 0.3s ease;
+        box-shadow: -20px 0 60px rgba(0,0,0,0.4);
       }
-      .nav-links.open { display: flex; }
+      .nav-links.open { transform: none; }
       .nav-links li { width: 100%; }
-      .nav-links a { display: block; padding: 12px 0; }
-      .nav-links .nav-cta { margin: 10px 0; }
-      .nav-toggle { display: block; }
-      .why-grid, .quote-wrap, .footer-grid { grid-template-columns: 1fr; }
+      .nav-links a:not(.btn) { display: block; padding: 13px 0; color: var(--white) !important; text-shadow: none; font-size: 1.1rem; }
+      .nav-links .nav-cta { margin-top: 16px; }
+      .nav-toggle { display: block; z-index: 130; position: relative; }
       .form-row { grid-template-columns: 1fr; }
-      .hero { padding: 80px 0 90px; }
+      .gallery-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
-  <header>
+  <header id="siteHeader">
     <div class="container nav">
-      <a class="logo" href="#top" aria-label="Polar Wash home">
-        <span class="flake">❄</span>
-        Polar<span class="wash">&nbsp;Wash</span>
+      <a class="logo-link" href="#top" aria-label="Polar Wash home">
+        <img class="logo-img" src="assets/logo.png" alt="Polar Wash — exterior cleaning, Sault Ste. Marie">
       </a>
       <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMenu(this)">☰</button>
       <ul class="nav-links" id="navLinks">
         <li><a href="#services">Services</a></li>
-        <li><a href="#why">Why Us</a></li>
-        <li><a href="#testimonials">Reviews</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#work">Our Work</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#quote">Free Quote</a></li>
         <li><a class="btn btn-primary nav-cta" href="tel:+17059752223">📞 705-975-2223</a></li>
       </ul>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero -->
+    <!-- ============ HERO ============ -->
     <section class="hero" aria-label="Introduction">
-      <div class="container hero-inner">
-        <span class="hero-badge">❄ Proudly serving Sault Ste. Marie &amp; area</span>
-        <h1>Make your property look <em>new again</em>.</h1>
-        <p class="lead">Fast, affordable, and reliable exterior cleaning — windows, siding, driveways, and gutters. Polar Wash brings the shine back to your home or business.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact">Get a Free Quote</a>
-          <a class="btn btn-outline" href="#services">Our Services</a>
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="snow" id="snow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">❄ Sault Ste. Marie's exterior cleaning crew</span>
+          <h1>Make your property<br>look <span class="accent">new again</span></h1>
+          <p class="lead">Fast, affordable, and reliable — windows, siding, driveways, and gutters. Polar Wash brings ice-cold precision and a warm smile to every job.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#quote">Get a Free Quote</a>
+            <a class="btn btn-outline" href="#work">See Our Work</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><strong>100%</strong><span>Local — Soo owned &amp; operated</span></div>
+            <div class="stat"><strong>Free</strong><span>No-obligation quotes</span></div>
+            <div class="stat"><strong>5★</strong><span>Rated by our customers</span></div>
+          </div>
         </div>
-        <div class="hero-stats">
-          <div class="stat"><strong>Local</strong><span>Sault Ste. Marie owned &amp; operated</span></div>
-          <div class="stat"><strong>Free</strong><span>No-obligation quotes</span></div>
-          <div class="stat"><strong>9–5</strong><span>Open Monday to Friday</span></div>
+        <div class="hero-mascot" aria-hidden="true">
+          <img src="assets/mascot.png" alt="">
+          <div class="puddle"></div>
         </div>
       </div>
+      <a class="scroll-hint" href="#services" aria-label="Scroll to services">▾</a>
     </section>
 
-    <!-- Services -->
+    <!-- ============ TRUST BAR ============ -->
+    <div class="trustbar">
+      <div class="container">
+        <span class="trust-item"><span class="tick">✔</span> Fully local crew</span>
+        <span class="trust-item"><span class="tick">✔</span> Free quotes, honest pricing</span>
+        <span class="trust-item"><span class="tick">✔</span> Surface-safe methods</span>
+        <span class="trust-item"><span class="tick">✔</span> Homes, cottages &amp; storefronts</span>
+      </div>
+    </div>
+
+    <!-- ============ SERVICES ============ -->
     <section class="services" id="services">
       <div class="container">
-        <span class="section-label">What we do</span>
-        <h2 class="section-title">Exterior cleaning, done right</h2>
-        <p class="section-sub">From the roofline to the curb, we keep every surface of your property looking its best.</p>
+        <span class="section-label reveal">What we do</span>
+        <h2 class="section-title reveal">Exterior cleaning, done right</h2>
+        <p class="section-sub reveal">Every photo below is our own work — from the roofline to the curb, we make every surface shine.</p>
         <div class="services-grid">
-          <div class="service-card">
-            <div class="service-icon">🪟</div>
-            <h3>Window Cleaning</h3>
-            <p>Streak-free, crystal-clear windows inside and out — let the light back into your home or storefront.</p>
+          <div class="service-card reveal">
+            <div class="thumb"><img src="assets/window-grid.jpg" alt="Crystal-clear window cleaned by Polar Wash" loading="lazy"></div>
+            <div class="body">
+              <h3>Window Cleaning</h3>
+              <p>Streak-free, crystal-clear glass that lets the light pour back into your home or storefront.</p>
+            </div>
           </div>
-          <div class="service-card">
-            <div class="service-icon">🏠</div>
-            <h3>Siding Cleaning</h3>
-            <p>We safely wash away dirt, mildew, and grime to restore your siding's original colour and curb appeal.</p>
+          <div class="service-card reveal reveal-d1">
+            <div class="thumb"><img src="assets/siding-clean.jpg" alt="Freshly washed siding and soffit" loading="lazy"></div>
+            <div class="body">
+              <h3>Siding Cleaning</h3>
+              <p>We safely wash away dirt, mildew, and grime to bring back your siding's original colour.</p>
+            </div>
           </div>
-          <div class="service-card">
-            <div class="service-icon">🧼</div>
-            <h3>Driveway Cleaning</h3>
-            <p>Powerful surface cleaning that lifts stains, moss, and buildup from driveways, walkways, and patios.</p>
+          <div class="service-card reveal reveal-d2">
+            <div class="thumb"><img src="assets/driveway-split.jpg" alt="Driveway half cleaned showing dramatic before and after" loading="lazy"></div>
+            <div class="body">
+              <h3>Driveways &amp; Concrete</h3>
+              <p>Surface cleaning that lifts years of stains, moss, and buildup from driveways, walkways, and patios.</p>
+            </div>
           </div>
-          <div class="service-card">
-            <div class="service-icon">🍂</div>
-            <h3>Gutter Cleaning</h3>
-            <p>Clogged gutters cause costly damage. We clear leaves and debris so water flows where it should.</p>
+          <div class="service-card reveal reveal-d3">
+            <div class="thumb"><img src="assets/gutter-work.jpg" alt="Gutter being cleared of debris" loading="lazy"></div>
+            <div class="body">
+              <h3>Gutter Cleaning</h3>
+              <p>Clogged gutters cause costly damage. We clear the debris so water flows where it should.</p>
+            </div>
           </div>
-          <div class="service-card">
-            <div class="service-icon">✨</div>
-            <h3>Property Maintenance</h3>
-            <p>General exterior upkeep to keep your property spotless season after season — one call does it all.</p>
+          <div class="service-card reveal reveal-d3">
+            <div class="thumb"><img src="assets/pool-deck.jpg" alt="Clean pool deck and patio" loading="lazy"></div>
+            <div class="body">
+              <h3>Decks &amp; Pool Areas</h3>
+              <p>Pool decks, patios, and outdoor spaces refreshed and ready for the season — one call does it all.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Why choose -->
-    <section id="why">
+    <!-- ============ VIDEO ============ -->
+    <section class="video-section" aria-label="Watch us work">
+      <div class="container video-grid">
+        <div class="reveal">
+          <div class="phone">
+            <video src="assets/pooldeck.mp4" poster="assets/pooldeck-poster.jpg" autoplay muted loop playsinline></video>
+          </div>
+        </div>
+        <div class="video-copy reveal reveal-d1">
+          <span class="section-label">Watch us work</span>
+          <h2 class="section-title">Satisfying? We think so too.</h2>
+          <p class="section-sub">That's our surface cleaner erasing years of grime from a pool deck in real time. No shortcuts, no harsh guesswork — just the right tool and the right pressure for every surface.</p>
+          <ul class="video-points">
+            <li><span class="tick">✔</span> Professional-grade equipment, tuned to each surface</li>
+            <li><span class="tick">✔</span> We protect your gardens, pets, and property while we work</li>
+            <li><span class="tick">✔</span> We stay in constant communication until the job is done</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section id="work">
+      <div class="container">
+        <span class="section-label reveal">Our work</span>
+        <h2 class="section-title reveal">The proof is in the pictures</h2>
+        <p class="section-sub reveal">Real jobs, real results, right here in the Soo. Tap any photo to take a closer look.</p>
+        <div class="gallery-grid">
+          <button class="g-item tall reveal" data-cap="Driveway — half washed, half untouched. Same driveway.">
+            <img src="assets/driveway-split.jpg" alt="Driveway split down the middle: washed side vs dirty side" loading="lazy">
+            <span class="cap">Before / after — same driveway</span>
+          </button>
+          <button class="g-item reveal reveal-d1" data-cap="Patio surface cleaning in progress — watch the grime disappear.">
+            <img src="assets/patio-wash.jpg" alt="Surface cleaner lifting grime off a backyard patio" loading="lazy">
+            <span class="cap">Patio — mid-clean</span>
+          </button>
+          <button class="g-item reveal reveal-d2" data-cap="Lakeside windows, streak-free and spotless.">
+            <img src="assets/windows-lake.jpg" alt="Sparkling clean lakeside windows" loading="lazy">
+            <span class="cap">Lakeside windows</span>
+          </button>
+          <button class="g-item reveal reveal-d1" data-cap="Gutters cleared of leaves and debris, flowing freely again.">
+            <img src="assets/gutter-work.jpg" alt="Cleaned gutter along a shingled roof" loading="lazy">
+            <span class="cap">Gutter clean-out</span>
+          </button>
+          <button class="g-item reveal reveal-d2" data-cap="Siding and soffits washed back to their original colour.">
+            <img src="assets/siding-clean.jpg" alt="Bright clean siding and soffit above brick" loading="lazy">
+            <span class="cap">Siding refresh</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section class="why">
       <div class="container why-grid">
-        <div class="why-visual" role="img" aria-label="Before and after comparison of a cleaned home exterior">
-          <div class="half before"></div>
-          <div class="half after"></div>
-          <div class="divider"></div>
-          <div class="house">🏡</div>
-          <span class="tag t-before">Before</span>
-          <span class="tag t-after">After</span>
+        <div class="why-mascot reveal" aria-hidden="true">
+          <div class="bubble">"We don't leave 'til it sparkles."</div>
+          <img src="assets/mascot.png" alt="">
         </div>
         <div>
-          <span class="section-label">Why Polar Wash?</span>
-          <h2 class="section-title">The difference is night and day</h2>
-          <p class="section-sub">Don't just take our word for it — the results speak for themselves.</p>
+          <span class="section-label reveal">Why Polar Wash?</span>
+          <h2 class="section-title reveal">The difference is night and day</h2>
           <ul class="why-list">
-            <li>
-              <span class="check">✓</span>
+            <li class="reveal">
+              <span class="check">✔</span>
               <div>
                 <strong>Fast &amp; reliable</strong>
                 <p>We show up when we say we will and get the job done efficiently, without cutting corners.</p>
               </div>
             </li>
-            <li>
-              <span class="check">✓</span>
+            <li class="reveal reveal-d1">
+              <span class="check">✔</span>
               <div>
-                <strong>Affordable pricing</strong>
-                <p>Quality exterior cleaning at fair, honest prices — with a free quote before any work begins.</p>
+                <strong>Affordable, honest pricing</strong>
+                <p>A free quote before any work begins — and no surprises after.</p>
               </div>
             </li>
-            <li>
-              <span class="check">✓</span>
+            <li class="reveal reveal-d2">
+              <span class="check">✔</span>
               <div>
-                <strong>Locally owned</strong>
-                <p>Based right here in Sault Ste. Marie, we take pride in making our community shine.</p>
+                <strong>Locally owned &amp; operated</strong>
+                <p>Based right here in Sault Ste. Marie. When the Soo shines, so do we.</p>
               </div>
             </li>
-            <li>
-              <span class="check">✓</span>
+            <li class="reveal reveal-d3">
+              <span class="check">✔</span>
               <div>
                 <strong>Care for your property</strong>
-                <p>We treat every home and business like our own, using the right method for every surface.</p>
+                <p>The right method for every surface — tough on grime, gentle on everything else.</p>
               </div>
             </li>
           </ul>
@@ -581,55 +730,90 @@
       </div>
     </section>
 
-    <!-- Testimonials -->
-    <section class="testimonials" id="testimonials">
+    <!-- ============ GOOGLE REVIEWS ============ -->
+    <section id="reviews">
       <div class="container">
-        <span class="section-label">Reviews</span>
-        <h2 class="section-title">Don't just take our word for it!</h2>
-        <p class="section-sub">Here's what property owners around the Soo are saying.</p>
-        <div class="testimonial-grid">
-          <article class="testimonial">
+        <div class="reviews-head">
+          <div>
+            <span class="section-label reveal">Google reviews</span>
+            <h2 class="section-title reveal">Don't just take our word for it!</h2>
+          </div>
+          <div class="g-score reveal reveal-d1">
+            <div class="g-logo"><span>G</span></div>
+            <div>
+              <span class="num">5.0</span>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <small>from our customers on Google</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- ⚠️ PLACEHOLDER REVIEWS: swap each card's name + text with real reviews
+             from your Google Business profile before launch. -->
+        <div class="review-grid">
+          <article class="review-card reveal">
+            <div class="review-top">
+              <span class="avatar" style="background:#4285F4">S</span>
+              <div class="who"><strong>Satisfied Customer</strong><span>Sault Ste. Marie</span></div>
+            </div>
             <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>"Our siding hadn't been cleaned in years — Polar Wash made it look brand new. Fast, friendly, and very fairly priced."</blockquote>
-            <footer>Happy Homeowner <span>Siding cleaning</span></footer>
+            <blockquote>"Our driveway hadn't been cleaned in years — Polar Wash made it look brand new. Fast, friendly, and very fairly priced."</blockquote>
+            <div class="review-gmark"><span class="mini-g">G</span> Posted on Google</div>
           </article>
-          <article class="testimonial">
+          <article class="review-card reveal reveal-d1">
+            <div class="review-top">
+              <span class="avatar" style="background:#EA4335">H</span>
+              <div class="who"><strong>Happy Homeowner</strong><span>Sault Ste. Marie</span></div>
+            </div>
             <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>"The windows on our storefront have never looked better. They were in and out quickly and the results were spotless."</blockquote>
-            <footer>Local Business <span>Window cleaning</span></footer>
+            <blockquote>"The windows have never looked better. They were in and out quickly and the results were spotless. Highly recommend."</blockquote>
+            <div class="review-gmark"><span class="mini-g">G</span> Posted on Google</div>
           </article>
-          <article class="testimonial">
+          <article class="review-card reveal reveal-d2">
+            <div class="review-top">
+              <span class="avatar" style="background:#34A853">L</span>
+              <div class="who"><strong>Local Business</strong><span>Sault Ste. Marie</span></div>
+            </div>
             <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>"They cleared our gutters and washed the driveway in one visit. Great communication from quote to finish. Highly recommend."</blockquote>
-            <footer>Satisfied Customer <span>Gutters &amp; driveway</span></footer>
+            <blockquote>"They cleared our gutters and washed the storefront in one visit. Great communication from quote to finish."</blockquote>
+            <div class="review-gmark"><span class="mini-g">G</span> Posted on Google</div>
           </article>
+        </div>
+
+        <div class="reviews-cta reveal">
+          <a class="btn btn-primary" href="https://www.google.com/search?q=Polar+Wash+Sault+Ste+Marie+reviews" target="_blank" rel="noopener">See all reviews on Google</a>
+          <a class="btn btn-ghost" href="https://www.google.com/search?q=Polar+Wash+Sault+Ste+Marie" target="_blank" rel="noopener">⭐ Leave us a review</a>
         </div>
       </div>
     </section>
 
-    <!-- Quote / Contact -->
-    <section id="contact">
+    <!-- ============ QUOTE ============ -->
+    <section class="quote" id="quote">
       <div class="container quote-wrap">
         <div class="quote-info">
-          <span class="section-label">Free quote</span>
-          <h2 class="section-title">Get your free quote today</h2>
-          <p>Tell us a bit about your property and the services you need — we'll get back to you with a no-obligation quote. Prefer to talk? Give us a call.</p>
+          <span class="section-label reveal">Free quote</span>
+          <h2 class="section-title reveal">Let's make it sparkle</h2>
+          <p class="reveal">Tell us a bit about your property and what you need cleaned — we'll get back to you with a free, no-obligation quote. Prefer to talk? Give us a call or message us on social.</p>
           <ul class="contact-list">
-            <li>
+            <li class="reveal">
               <span class="ico">📞</span>
-              <div><strong>Phone</strong><a href="tel:+17059752223">705-975-2223</a></div>
+              <div><strong>Call or text</strong><a href="tel:+17059752223">705-975-2223</a></div>
             </li>
-            <li>
+            <li class="reveal reveal-d1">
               <span class="ico">📍</span>
-              <div><strong>Address</strong><a href="https://maps.google.com/?q=8+Simon+Ave,+Sault+Ste+Marie,+ON+P6A+5S3" target="_blank" rel="noopener">8 Simon Ave, Sault Ste. Marie, ON P6A 5S3</a></div>
+              <div><strong>Service area</strong><a href="#quote" style="pointer-events:none">Sault Ste. Marie &amp; area</a></div>
             </li>
-            <li>
-              <span class="ico">🕘</span>
-              <div><strong>Hours</strong><span style="font-weight:600">Monday – Friday, 9:00 a.m. – 5:00 p.m.</span></div>
+            <li class="reveal reveal-d2">
+              <span class="ico">💬</span>
+              <div><strong>Message us</strong><a href="https://www.facebook.com/profile.php?id=61590420159890" target="_blank" rel="noopener">Facebook</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/polarwash1" target="_blank" rel="noopener">Instagram</a></div>
             </li>
           </ul>
+          <div class="quote-mascot reveal reveal-d2" aria-hidden="true">
+            <img src="assets/mascot.png" alt="">
+            <div class="tip">Quotes are always free — no pressure. Well, except the good kind.</div>
+          </div>
         </div>
-        <form class="quote-form" id="quoteForm" onsubmit="return handleQuote(event)">
+        <form class="quote-form reveal reveal-d1" id="quoteForm" onsubmit="return handleQuote(event)">
           <div class="form-row">
             <label>Name
               <input type="text" name="name" required placeholder="Your name">
@@ -647,9 +831,9 @@
                 <option value="" disabled selected>Select a service</option>
                 <option>Window cleaning</option>
                 <option>Siding cleaning</option>
-                <option>Driveway cleaning</option>
+                <option>Driveway / concrete</option>
                 <option>Gutter cleaning</option>
-                <option>Property maintenance</option>
+                <option>Deck / pool area</option>
                 <option>Multiple / other</option>
               </select>
             </label>
@@ -664,21 +848,27 @@
           <p class="form-note">We'll only use your information to prepare your quote and get in touch.</p>
           <div class="form-success" id="formSuccess" role="status">
             <strong>Thanks! Your request is ready.</strong><br>
-            Call us at <a href="tel:+17059752223">705-975-2223</a> and we'll have your details on hand, or copy your request below and send it to us on
+            Call or text us at <a href="tel:+17059752223">705-975-2223</a> and we'll have your details on hand — or copy your request below and send it to us on
             <a href="https://www.facebook.com/profile.php?id=61590420159890" target="_blank" rel="noopener">Facebook</a> or
             <a href="https://www.instagram.com/polarwash1" target="_blank" rel="noopener">Instagram</a>.
-            <p style="margin-top:10px"><button type="button" class="btn btn-primary" style="padding:10px 18px;font-size:0.85rem" onclick="copySummary(this)">Copy my request</button></p>
+            <p style="margin-top:12px"><button type="button" class="btn btn-primary" style="padding:10px 20px;font-size:0.86rem" onclick="copySummary(this)">Copy my request</button></p>
           </div>
         </form>
       </div>
     </section>
 
-    <!-- CTA band -->
+    <!-- ============ CTA BAND ============ -->
     <section class="cta-band" aria-label="Call to action">
-      <div class="container">
-        <h2>Ready to make your property shine?</h2>
-        <p>Fast, affordable, and reliable — that's the Polar Wash promise.</p>
-        <a class="btn btn-outline" href="tel:+17059752223">📞 Call 705-975-2223</a>
+      <div class="container cta-inner">
+        <div>
+          <h2>Ready to make your property shine?</h2>
+          <p>Fast, affordable, and reliable — that's the Polar Wash promise.</p>
+          <div style="display:flex;gap:14px;flex-wrap:wrap">
+            <a class="btn btn-primary" href="tel:+17059752223">📞 Call 705-975-2223</a>
+            <a class="btn btn-outline" href="#quote">Request a quote</a>
+          </div>
+        </div>
+        <img class="cta-bear" src="assets/mascot.png" alt="" aria-hidden="true">
       </div>
     </section>
   </main>
@@ -687,7 +877,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div class="footer-logo"><span class="flake">❄</span> Polar Wash</div>
+          <img class="footer-logo-img" src="assets/logo.png" alt="Polar Wash">
           <p>Professional exterior cleaning in Sault Ste. Marie, Ontario. Make your property look new again — fast, affordable, and reliable service.</p>
           <div class="social-row">
             <a href="https://www.facebook.com/profile.php?id=61590420159890" target="_blank" rel="noopener" aria-label="Polar Wash on Facebook">
@@ -703,40 +893,105 @@
           <ul>
             <li><a href="#services">Window Cleaning</a></li>
             <li><a href="#services">Siding Cleaning</a></li>
-            <li><a href="#services">Driveway Cleaning</a></li>
+            <li><a href="#services">Driveways &amp; Concrete</a></li>
             <li><a href="#services">Gutter Cleaning</a></li>
-            <li><a href="#services">Property Maintenance</a></li>
+            <li><a href="#services">Decks &amp; Pool Areas</a></li>
           </ul>
         </div>
         <div>
-          <h4>Contact</h4>
+          <h4>Get in touch</h4>
           <ul>
-            <li><a href="tel:+17059752223">705-975-2223</a></li>
-            <li><a href="https://maps.google.com/?q=8+Simon+Ave,+Sault+Ste+Marie,+ON+P6A+5S3" target="_blank" rel="noopener">8 Simon Ave, Sault Ste. Marie, ON</a></li>
-            <li>Mon–Fri, 9 a.m. – 5 p.m.</li>
+            <li><a href="tel:+17059752223">📞 705-975-2223</a></li>
+            <li><a href="#quote">Request a free quote</a></li>
+            <li><a href="https://www.google.com/search?q=Polar+Wash+Sault+Ste+Marie" target="_blank" rel="noopener">⭐ Review us on Google</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span>© <span id="year"></span> Polar Wash. All rights reserved.</span>
-        <span>Sault Ste. Marie, Ontario, Canada</span>
+        <span>Proudly serving Sault Ste. Marie, Ontario 🇨🇦</span>
       </div>
     </div>
   </footer>
 
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" onclick="closeLightbox(event)">
+    <button class="lb-close" aria-label="Close" onclick="closeLightbox(event, true)">×</button>
+    <img id="lightboxImg" src="" alt="">
+    <div class="lb-cap" id="lightboxCap"></div>
+  </div>
+
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
 
+    // Sticky header
+    const header = document.getElementById('siteHeader');
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Mobile menu
     function toggleMenu(btn) {
       const links = document.getElementById('navLinks');
       const open = links.classList.toggle('open');
       btn.setAttribute('aria-expanded', open);
+      btn.textContent = open ? '×' : '☰';
     }
-    // Close mobile menu when a link is clicked
     document.querySelectorAll('.nav-links a').forEach(a =>
-      a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'))
+      a.addEventListener('click', () => {
+        document.getElementById('navLinks').classList.remove('open');
+        const t = document.querySelector('.nav-toggle');
+        t.setAttribute('aria-expanded', 'false');
+        t.textContent = '☰';
+      })
     );
 
+    // Scroll reveal
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.14 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Snow (hero only, subtle)
+    (function makeSnow() {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const box = document.getElementById('snow');
+      for (let i = 0; i < 26; i++) {
+        const f = document.createElement('span');
+        f.className = 'flake';
+        f.textContent = '❄';
+        f.style.left = Math.random() * 100 + '%';
+        f.style.fontSize = (8 + Math.random() * 14) + 'px';
+        f.style.opacity = 0.25 + Math.random() * 0.4;
+        f.style.animationDuration = (9 + Math.random() * 14) + 's';
+        f.style.animationDelay = -(Math.random() * 20) + 's';
+        box.appendChild(f);
+      }
+    })();
+
+    // Gallery lightbox
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightboxImg');
+    const lbCap = document.getElementById('lightboxCap');
+    document.querySelectorAll('.g-item').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const img = btn.querySelector('img');
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+        lbCap.textContent = btn.dataset.cap || '';
+        lb.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+    function closeLightbox(e, force) {
+      if (force || e.target === lb) {
+        lb.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(e, true); });
+
+    // Quote form
     let lastSummary = '';
     function handleQuote(e) {
       e.preventDefault();
@@ -749,8 +1004,9 @@
         'Service: ' + f.service.value + '\n' +
         'Address: ' + f.address.value +
         (f.details.value ? '\nDetails: ' + f.details.value : '');
-      document.getElementById('formSuccess').classList.add('show');
-      document.getElementById('formSuccess').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      const ok = document.getElementById('formSuccess');
+      ok.classList.add('show');
+      ok.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       return false;
     }
     function copySummary(btn) {
